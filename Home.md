@@ -1,1 +1,5 @@
 Welcome to the K8S-HINTechnologies wiki!
+
+
+1. Introduction
+2. [Installation](https://github.com/harishgorla5/K8S-HINTechnologies/wiki/K8S_Installation)
