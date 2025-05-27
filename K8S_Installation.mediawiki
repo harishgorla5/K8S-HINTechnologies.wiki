@@ -51,8 +51,6 @@ Log in to each worker node and repeat:
 
 <img src="https://github.com/user-attachments/assets/cd58f0ae-aaba-49df-abb8-a926f616c93b" alt="Joining Worker to Master" width="600">
 
-
-== Step 9: Validate the Cluster ==
 == Step 9: Validate the Cluster ==
 On the master node, validate the setup:
 
