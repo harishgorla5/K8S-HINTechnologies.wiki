@@ -55,8 +55,8 @@ Log in to each worker node and repeat:
 == Step 9: Validate the Cluster ==
 == Step 9: Validate the Cluster ==
 On the master node, validate the setup:
-<pre>
+
 kubectl get nodes -n kube-system
-</pre>
+
 
 
