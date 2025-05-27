@@ -1,0 +1,62 @@
+= Kubernetes Cluster Setup Guide =
+
+== Step 1: Create Linux Servers ==
+* Create '''3 Linux servers'''.
+* Ensure the '''/dev/root''' mount has more than '''20GB''' of space.
+
+== Step 2: Download the Kubernetes Script ==
+Log in to each server and run:
+<pre>
+wget https://raw.githubusercontent.com/harishgorla5/K8S-HINTechnologies/refs/heads/main/k8s.sh
+</pre>
+
+== Step 3: Set Permissions ==
+Make the script executable:
+<pre>
+chmod 777 k8s.sh
+</pre>
+
+== Step 4: Execute the Script ==
+Run the script:
+<pre>
+sh k8s.sh
+</pre>
+
+== Step 5: Choose Master Node Setup ==
+When prompted in the script menu:
+* Select '''1'''
+* Then choose '''Master Node Setup'''
+
+== Step 6: Lost Join Command? ==
+If you lose the '''kubeadm join''' command, you can regenerate it by running:
+<pre>
+kubeadm token create --print-join-command
+</pre>
+
+== Step 7: Setup Worker Nodes ==
+Log in to each worker node and repeat:
+* Steps 2 to 4
+
+
+<img src="https://github.com/user-attachments/assets/0aef067a-bf14-43c9-b570-9c6aa949181d" alt="Worker Node Script Execution" width="600">
+
+
+
+<img src="https://github.com/user-attachments/assets/cf7ac536-e915-4917-b0f9-62bba3cb2a3b" alt="Worker Script Output" width="600">
+
+
+== Step 8: Join Workers to Master ==
+* Run the join command (from step 6) on each worker node.
+
+
+<img src="https://github.com/user-attachments/assets/cd58f0ae-aaba-49df-abb8-a926f616c93b" alt="Joining Worker to Master" width="600">
+
+
+== Step 9: Validate the Cluster ==
+== Step 9: Validate the Cluster ==
+On the master node, validate the setup:
+<pre>
+kubectl get nodes -n kube-system
+</pre>
+
+
