@@ -2,5 +2,5 @@ Welcome to the K8S-HINTechnologies wiki!
 
 # Introduction
 # [https://github.com/harishgorla5/K8S-HINTechnologies/wiki/K8S_Installation Installation]
+# [https://github.com/harishgorla5/Project04/wiki/05_EKS-Setup EKS_Setup]
 # [https://github.com/harishgorla5/K8S-HINTechnologies/wiki/k8s_Job Jobs]
-# 
