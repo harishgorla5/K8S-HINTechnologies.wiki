@@ -1,0 +1,10 @@
+# Pod
+# REplication Controller
+# ReplicaSet
+# DaemonSet
+# Deployment
+# Service
+# ClusterIP
+# NodePort
+# Volume
+# Job
