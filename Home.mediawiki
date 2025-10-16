@@ -2,7 +2,7 @@ Welcome to the K8S-HINTechnologies wiki!
 
 # [https://github.com/harishgorla5/K8S-HINTechnologies/wiki/Introduction Introduction]
 # [https://github.com/harishgorla5/K8S-HINTechnologies/wiki/K8S_Installation Installation]
-# Deployment's In K8S
+# [https://github.com/harishgorla5/HINTechnologies_K8S/wiki/Kubernetes-Objects]
 # 
 # 
 #
